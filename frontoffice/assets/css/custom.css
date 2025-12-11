@@ -1,0 +1,3 @@
+/* Override submenu link colors for better visibility */
+.main-header .main-menu ul ul.submenu > li > a { color: #111 !important; }
+.main-header .main-menu ul ul.submenu > li > a:hover { color: #0056b3 !important; }

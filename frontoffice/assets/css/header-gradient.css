@@ -1,0 +1,32 @@
+/* Navbar gradient overrides: black (top) -> purple (bottom) */
+
+/* Make the top header area explicitly black so the element above the navbar
+   is always solid black regardless of other rules. */
+.header-area .header-top,
+.header-top.black-bg{
+  background: #000000 !important;
+}
+
+.header-area .header-bottom{
+  border-top:1px solid rgb(0, 0, 0);
+  box-shadow:0px 0px 36px 0px rgba(0,0,0,0.1);
+  background: linear-gradient(to bottom, #000000 0%, #5b2ee6 100%);
+}
+
+/* Ensure the sticky header keeps the same gradient */
+.sticky-bar{
+  background: linear-gradient(to bottom, #000000 0%, #5b2ee6 100%) !important;
+}
+
+/* Menu link colors for dark background */
+.header-area .header-bottom .main-menu ul li a{
+  color: #ffffff !important;
+}
+.header-area .header-bottom .main-menu ul li a:hover{
+  color: #ffd6ff !important;
+}
+
+/* Keep submenu background white for contrast */
+.header-area .header-bottom .main-menu ul ul.submenu{
+  background: #ffffff;
+}
